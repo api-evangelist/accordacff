@@ -91,28 +91,35 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Accordacff Authentication](https://apis.io/security/accordacff/accordacff-authentication/)
-- [Accordacff Domain Security](https://apis.io/security/accordacff/accordacff-domain-security/)
-- [Accordacff Trust Center](https://apis.io/security/accordacff/accordacff-trust-center/)
-- [Accordacff Vulnerability Disclosure](https://apis.io/security/accordacff/accordacff-vulnerability-disclosure/)
+- [Accord Authentication](https://apis.io/security/accordacff/accordacff-authentication/)
+- [Accord Domain Security](https://apis.io/security/accordacff/accordacff-domain-security/)
+- [Accord Trust Center](https://apis.io/security/accordacff/accordacff-trust-center/)
+- [Accord Vulnerability Disclosure](https://apis.io/security/accordacff/accordacff-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Accordacff Scopes](https://apis.io/scopes/accordacff/accordacff-scopes/)
+- [Accord Scopes](https://apis.io/scopes/accordacff/accordacff-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Accordacff Plans Pricing](https://apis.io/plans/accordacff/accordacff-plans-pricing/)
+- [Accord Plans Pricing](https://apis.io/plans/accordacff/accordacff-plans-pricing/)
+- [Accord Price Estimates](https://apis.io/plans/accordacff/accordacff-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Accordacff Rate Limits](https://apis.io/rate-limits/accordacff/accordacff-rate-limits/)
+- [Accord Rate Limits](https://apis.io/rate-limits/accordacff/accordacff-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Accord Finops](https://apis.io/finops/accordacff/accordacff-finops/)
 
 ## Where to find this API
 
@@ -132,18 +139,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.8** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
+| Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 92.1 |
+| Access clarity | 85.1 |
 
-**Agent readiness 28.5** — agent-aware
+**Agent readiness 27.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,8 +175,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 39.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 33.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/accordacff/](https://apis.io/providers/accordacff/).
 
