@@ -1,0 +1,76 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://inaccord.com/pricing
+sources:
+- https://inaccord.com/pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: per-seat
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Tiered per-user pricing plus unspecified platform fee; Enterprise is custom. All tiers say 'Talk
+  to Sales'.
+plan_count: 3
+currency: USD
+plans:
+- name: Starter
+  price_text: Starting at $ 99 per user/month + platform fee
+  price: 99
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: Playbooks, Execution Scoring, CRM Integration; Opportunities & Custom Objects; Deals;
+    Zapier; 2 onboarding sessions
+- name: Growth
+  price_text: Starting at $ 119 per user/month + platform fee
+  price: 119
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: 'Everything in starter plus: Deal Reviews, Gong Integration; Read Access; Zapier, Native
+    CRM, Gong, and Zoom; 10 hours of onboarding & 1 playbook build'
+- name: Enterprise
+  price_text: Custom per user/month + platform fee
+  period: month
+  unit: per user
+  included_quota: 'Everything in growth plus: Single Sign-on, API Support; Read and Write Access; SSO
+    & API; 1:1 training & 3 playbook builds'
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - seat
+  units:
+  - seat
+  plans:
+  - name: Starter
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Growth
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Enterprise
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
